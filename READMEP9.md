@@ -55,16 +55,16 @@
 ## 📁 Project Structure
 
 ```text
-Pandas-Analyzer-Data-Visualization/
+Pandas-Analyzer/
 │
-├── Pandas_Analyzer.ipynb
+├── P9 Pandas analyzer.ipynb
 ├── data/
 │   └── sales_data.csv
-├── scatter_plot.png
+├── 8.png
 └── README.md
 ```
 
-*Your actual folder and file names may vary. In the program, enter the correct path to your CSV file.*
+
 
 ## ▶️ How to Run
 
@@ -217,11 +217,6 @@ The project provides the following six plot options:
 
 **Girish Gondaliya**
 
-## 🙏 Acknowledgement
-
-I would like to express my sincere gratitude to **Girish Gondaliya** for the guidance and support throughout this project.
-
----
 
 <div align="center">
 
